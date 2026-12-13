@@ -13,7 +13,7 @@ Ask it a question in Bahasa Indonesia or English. It looks up the answer in the 
 ![Offline](https://img.shields.io/badge/100%25-offline-orange)
 ![Tests](https://img.shields.io/badge/tests-268%20passing-2ea44f)
 
-Designed and built by Yours Truly
+AI assistant designed and built by Yours Truly · Robot navigation and ROS 2 side by [DakreJet](https://github.com/DakreJet)
 
 </div>
 
@@ -111,6 +111,8 @@ The kiosk page uses these endpoints on `http://127.0.0.1:8000`, and the robot's 
 | `GET /api/status` | Ready or busy |
 
 ## Walking visitors around
+
+> The robot's navigation and ROS 2 side (the `nav_bridge` node, map and patrol) was built by [DakreJet](https://github.com/DakreJet). This repo only sends it commands.
 
 MIRAI can lead a visitor to a place, patrol, go back home and stop, by voice or typed text, in either language:
 
