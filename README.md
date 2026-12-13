@@ -13,7 +13,7 @@ Ask it a question in Bahasa Indonesia or English. It looks up the answer in the 
 ![Offline](https://img.shields.io/badge/100%25-offline-orange)
 ![Tests](https://img.shields.io/badge/tests-268%20passing-2ea44f)
 
-Designed and built by Yours Truly
+Designed and built by SkyR & DakreJet
 
 </div>
 
